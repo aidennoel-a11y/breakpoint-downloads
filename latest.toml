@@ -1,17 +1,18 @@
-version = "0.2.0"
+version = "0.3.0"
 notes = """
-Pistol, rifle and grenade. Hold one and press F.
-Every material breaks its own way.
-Buildings fall when their supports go.
-New controls: WASD moves the camera, pick items from the bar at the bottom, E or Q adds them.
+Real people: bones, muscles and organs inside, and they balance, step, fall, get up, clutch wounds and crawl.
+Injuries matter: broken bones, cut spines, blood loss, lost limbs. Press I on somebody to see their health.
+Gore setting in the menu: Full, Reduced or Off.
+Hold E or Q to see where an item will go, let go to place it.
+What you pick up now swings freely until you turn it, and you can lift anything.
 """
 
 [windows]
-file = "builds/BREAKPOINT-0.2.0.exe"
-size = 16957952
-sha256 = "e8994eb0b5c08e2088a56c4063099c969f67474cb0fa8aa68bcc32c65bcdb208"
+file = "builds/BREAKPOINT-0.3.0.exe"
+size = 17250816
+sha256 = "66469f5544af911a1cbb99c2217fe494d901c3f9b0d4f1af051289e631f878ed"
 
 [macos]
-file = "builds/BREAKPOINT-0.2.0-mac.zip"
-size = 6504058
-sha256 = "8e0fac596fdd4ed9e647c52eb7b9d556ba5cf14ba12b48a63ffd995a42c88200"
+file = "builds/BREAKPOINT-0.3.0-mac.zip"
+size = 6611603
+sha256 = "8b1c603986e644e912761cf3d150e0a2266f34222397c10c38ada855765ceecd"
