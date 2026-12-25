@@ -1,21 +1,19 @@
-version = "0.4.0"
+version = "0.7.0"
 notes = """
-Item bar with tabs, search, favourites and recent items: furniture, containers, building parts, shapes and medical items.
-Connect tool: rope, chain, rod, spring, hinge, weld, motor and piston. All of them break under load. F works motors and pistons.
-Right-click anything: hold in place, duplicate, copy, heal, mend, bigger, smaller, delete.
-Select tool for several things at once. Undo with Z, slow motion with T.
-Save and load whole scenes, damage and all, and save what you build as your own creations.
-Bandage, tourniquet, splint, blood bag and defibrillator: hold one against somebody and press F.
-Bullets no longer go through a whole crowd: a pistol bullet stops in one person, a rifle bullet in two or three.
-"Clear debris" in the menu sweeps up dust, rubble and tiny broken bits.
+Vehicles: car, truck, motorcycle, tank and helicopter. Point at one and press R to drive with WASD. They crumple and break apart.
+Machines: crusher, press, saw table, conveyor, crane, wrecking crane, turret, fan, magnet, winch, thruster, sensors, timers and logic gates.
+Many more guns, bombs and blades. People can hold and fire them, wear armour, fight each other and sit in vehicles.
+Fire, water, oil, fuel, acid and electricity: things burn, float, melt and give shocks.
+New arenas: house, tower block, street, bridge over water, bunker and sandbox. Houses, trees and furniture are in the bar too.
+"Clear debris" in the menu gets rid of tiny broken bits.
 """
 
 [windows]
-file = "builds/BREAKPOINT-0.4.0.exe"
-size = 18586624
-sha256 = "f6c68ff6238de3aa8cffc203aa4bbdf5d6cb27e4b281d17ad43827065fe5ee97"
+file = "builds/BREAKPOINT-0.7.0.exe"
+size = 19912192
+sha256 = "44386c995d228a0407acb63fedb858cfa3f77e053216469dc21e548f2273bbdc"
 
 [macos]
-file = "builds/BREAKPOINT-0.4.0-mac.zip"
-size = 7048719
-sha256 = "e433b8d1051182dd99d9a85f5ddb0df1ad018ead34bb7abf87f4429df94dd786"
+file = "builds/BREAKPOINT-0.7.0-mac.zip"
+size = 7453346
+sha256 = "665249970ebf7d3c725cffe969b1b103cef3079037b517b9f6ec0086ed35a81f"
