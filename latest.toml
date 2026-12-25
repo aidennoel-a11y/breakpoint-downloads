@@ -1,29 +1,21 @@
-version = "0.9.1"
+version = "0.10.0"
 notes = """
-New in 0.9.1: the speed test is among the maps, with a clear table at the end. It always measures the plain game, whatever your mods and options, and measures again whatever was too slow.
-Also new since 0.8.0:
-No more stutter at the first splash of water or blood.
-Mods! Add your own weapons, things, people and materials with text files and pictures. Options, then Mods, makes an example to start from and explains every mistake.
-Seven maps to choose from when the game starts: field, city, farm, water world, lava, a very deep pit, and indoors. All but the field are three times as wide.
-Zombies, skeletons and metal robots. Whoever burns to a crisp is only a skeleton.
-Building parts come in standard sizes in every material: beams, posts, pillars, planks, panels and blocks, with brick, wood and stone in many looks.
-Connectors are now rope, chain, electric wire, fixed connection and signal wire, with unbreakable ones. Pistons, motor and winch are machines of their own.
-Grab a tree, a post or a wall and pull it out of the ground.
-The nuke sends a shock wave across the whole map. The new hydrogen bomb is three times as strong. Bombs dropped from the air turn nose down.
-The Fire tool pours burning drops that fall and set things alight.
-Hot air shimmers over fires and lava, blasts bend the picture, and lava swirls and glows.
-More sounds: waves, birds, crickets, traffic, switches, snapping ropes, steam, lava, tearing roots.
-New options: whole screen, size of the menus, how much smoke and sparks, camera speed and more.
-Furniture and appliances share one tab, Household.
-Windows has a proper installer now.
+New in 0.10.0: scenes saved on the large maps (city, farm, water, lava, indoors) can be opened again. 0.9.1 saved them, but refused to open them. Your files are fine.
+Rewind: hold Tab and the last ten seconds run backwards. Let go and time goes on from there.
+Undo (Z) now brings back what you deleted, erased, shot or set on fire, not only what you placed.
+Animals: cow, dog, chicken, fish and shark, all with bones and organs. They live on the farm, in the city and in the sea, and have a tab of their own in the bar.
+Disasters on the World page: earthquake, tornado, meteors and flood, each mild, strong or terrible, and all at once if you like.
+The nuke and the hydrogen bomb no longer make the game stutter.
+Water costs less, above all with large things floating in it.
+Cars, trucks and the tractor on the farm, in the city and indoors no longer lose wheels when the map opens.
 """
 
 [windows]
-file = "builds/BREAKPOINT-0.9.1.exe"
-size = 30255616
-sha256 = "3d46776fe4b3d4ef46174130ca0b017ca202ffc520c17e5eacc2e2d8fcd82475"
+file = "builds/BREAKPOINT-0.10.0.exe"
+size = 22561792
+sha256 = "3b8ae75635728d46899dec768db4cf70d8af82d243452b9865ea57b9112d536a"
 
 [macos]
-file = "builds/BREAKPOINT-0.9.1-mac.zip"
-size = 8421632
-sha256 = "59048fcc5a8ef0155392979c4bcabe3c01318fd693d645ce89333754b1422dfa"
+file = "builds/BREAKPOINT-0.10.0-mac.zip"
+size = 8637616
+sha256 = "02a4b53f91b2e55fabc11ecd34c941c4856e6db9c844b8a61cb0a2962f903714"
