@@ -1,19 +1,26 @@
-version = "0.7.0"
+version = "0.8.0"
 notes = """
-Vehicles: car, truck, motorcycle, tank and helicopter. Point at one and press R to drive with WASD. They crumple and break apart.
-Machines: crusher, press, saw table, conveyor, crane, wrecking crane, turret, fan, magnet, winch, thruster, sensors, timers and logic gates.
-Many more guns, bombs and blades. People can hold and fire them, wear armour, fight each other and sit in vehicles.
-Fire, water, oil, fuel, acid and electricity: things burn, float, melt and give shocks.
-New arenas: house, tower block, street, bridge over water, bunker and sandbox. Houses, trees and furniture are in the bar too.
-"Clear debris" in the menu gets rid of tiny broken bits.
+Sound! Guns, bombs, crashes, engines, fire, water, footsteps. Every material sounds different. M switches it off, Options has the volume.
+New World page in the menu: temperature, gravity, time of day and wind. Water freezes and boils, people suffer from cold and heat, and nights are dark except for lamps, fires and gunfire.
+People walk, run, back away and turn round on their own legs. Point at one and press R to walk them about with A and D, Shift runs.
+Sides: right-click a person and pick a colour. People on the same side do not fight each other.
+Knives, spears and axes work better, tanks no longer get stuck, and wheels stay outside the car.
+Gore, sound, the speed test and the like have moved to the Options page of the menu.
+Buildings and towers topple over when too little is left under one side.
+G now switches slow motion on and off. Hold in place has moved to T.
+A wrecking ball, a car or anything else heavy that lands on somebody crushes them.
+People who lose half their body, their heart or most of their blood pass out and die much sooner.
+Ground with a hole dug under it caves in, and takes what stands on it along.
+Live bombs look live: grenade pins fly off and the fuse sparks, the wick of dynamite burns down, lights blink faster and faster.
+Flames no longer shine through walls: they splash against whatever is in the way.
 """
 
 [windows]
-file = "builds/BREAKPOINT-0.7.0.exe"
-size = 19912192
-sha256 = "44386c995d228a0407acb63fedb858cfa3f77e053216469dc21e548f2273bbdc"
+file = "builds/BREAKPOINT-0.8.0.exe"
+size = 20478976
+sha256 = "1b04140ea369cffc2403edb23e98e88b322a8f598c8f2a9fa6082859be588eef"
 
 [macos]
-file = "builds/BREAKPOINT-0.7.0-mac.zip"
-size = 7453346
-sha256 = "665249970ebf7d3c725cffe969b1b103cef3079037b517b9f6ec0086ed35a81f"
+file = "builds/BREAKPOINT-0.8.0-mac.zip"
+size = 7693155
+sha256 = "66f88a7202adf789ea5f7c0dc48e9dec9f6729cef6000b70f5471e3422c39810"
