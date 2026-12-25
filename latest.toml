@@ -1,5 +1,8 @@
-version = "0.9.0"
+version = "0.9.1"
 notes = """
+New in 0.9.1: the speed test is among the maps, with a clear table at the end. It always measures the plain game, whatever your mods and options, and measures again whatever was too slow.
+Also new since 0.8.0:
+No more stutter at the first splash of water or blood.
 Mods! Add your own weapons, things, people and materials with text files and pictures. Options, then Mods, makes an example to start from and explains every mistake.
 Seven maps to choose from when the game starts: field, city, farm, water world, lava, a very deep pit, and indoors. All but the field are three times as wide.
 Zombies, skeletons and metal robots. Whoever burns to a crisp is only a skeleton.
@@ -16,11 +19,11 @@ Windows has a proper installer now.
 """
 
 [windows]
-file = "builds/BREAKPOINT-0.9.0.exe"
-size = 21725184
-sha256 = "01d9472a2225bac7e3794e67fce0b62339fa4563b159d486d9f5fc82274902cf"
+file = "builds/BREAKPOINT-0.9.1.exe"
+size = 30255616
+sha256 = "3d46776fe4b3d4ef46174130ca0b017ca202ffc520c17e5eacc2e2d8fcd82475"
 
 [macos]
-file = "builds/BREAKPOINT-0.9.0-mac.zip"
-size = 8317282
-sha256 = "b26812e67d5a83a3eda933a9b25b5d5b43c109827d788dd2ecae88b900cf7e89"
+file = "builds/BREAKPOINT-0.9.1-mac.zip"
+size = 8421632
+sha256 = "59048fcc5a8ef0155392979c4bcabe3c01318fd693d645ce89333754b1422dfa"
