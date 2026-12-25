@@ -5,7 +5,9 @@ A 2D physics sandbox where everything breaks. Early test version.
 ## Download
 
 - **Mac** (Apple chip, macOS 12 or newer): [BREAKPOINT-mac.zip](../../raw/main/BREAKPOINT-mac.zip)
-- **Windows**: [BREAKPOINT.exe](../../raw/main/BREAKPOINT.exe)
+- **Windows**: [BREAKPOINT-setup.exe](../../raw/main/BREAKPOINT-setup.exe)
+  installs it. Or take just the game, which needs no installing:
+  [BREAKPOINT.exe](../../raw/main/BREAKPOINT.exe)
 
 After that the game offers new versions by itself.
 
